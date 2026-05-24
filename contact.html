@@ -1,0 +1,185 @@
+ <!----===CONTACT PAGE CREATED BY JULIET ANEKE=======-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>restaurante peak</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+    <!---- FONT AWESOME CDN-->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!--CSS LINK-->
+    <link rel="stylesheet" href="./css/contact.css">
+    <link rel="stylesheet" href="./css/nav.css">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body id="page-contact">
+    
+  <!-- =========================================================
+       HEADER & NAV
+       ========================================================= -->
+    <header role="banner">
+        <div class="nav-inner">
+
+            <a href="index.html" class="logo">Restaurante <span>Peak</span></a>
+
+            <!-- Checkbox holds the open/closed state — hidden visually -->
+            <input type="checkbox" id="nav-toggle" class="nav-checkbox" />
+
+            <!-- Label IS the hamburger — clicking it toggles the checkbox -->
+            <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+            </label>
+
+            <nav role="navigation" aria-label="main">
+
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        
+    <!---Hero SECTION---->
+        <section class="hero">
+            <H1>VISIT US</H1>
+            <P>WE'D LOVE TO HEAR FROM YOU</P>
+            <div class="overlay"></div>
+        </section>
+
+
+        <!---CONTACT SAECTION---->
+        <section class="Contact-section">
+            <div class="container">
+                <div class="contact-address">
+                    <h3 class="contact-title">CONTACT INFORMATION</h3>
+                    <div class="contain">
+                        <div class="span"> 
+                            <div><span><i class="fa-solid fa-house"></i></span></div> 
+                            <div><i class="fa-solid fa-phone"></i></div> 
+                            <div><i class="fa-solid fa-envelope"></i></div> 
+                        </div>
+
+                        <div class="details">
+                            <div>121, Nza Street, Independence Layout, Enugu</div>
+                            <div><a href="tel:+234">call us :+234801234565</a></div>
+                            <div><a href="info@restaurantepeak.com">info@restaurantepeak.com</a></div>
+                        </div>
+                    </div>
+
+                    <div class="hours">
+                    <h4> OPENING HOURS</h4>
+                    <div class="content">
+                        <div class="days">
+                            <div>Tuesday-wednesday</div>
+                            <div>Friday</div> 
+                            <div>Saturday</div> 
+                            <div>Sunday</div> 
+                        </div>
+
+                        <div class="time">
+                            <div>10.00am - 12.00pm</div>
+                            <div>10.00pm - 11.00pm</div>
+                            <div>11.00am - 11.00pm</div>
+                            <div>10.00am - 9.00pm</div>
+                        </div>
+
+                    </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 class="contact-title">MAKE A RESERVATION</h3>
+                    <form>
+                        <div class="contact-info">
+                            <div>
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your name">
+                            </div>
+
+                            <div>
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="You@email.com">
+                            </div>
+
+                            <div>
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+234">
+                            </div>
+
+                            <div>
+                                <label for="guests">Number of Guests</label>
+                                <input type="number" id="guests" name="guests" placeholder="e.g 4">
+                            </div>
+
+                            <div>
+                                <label for="date">Preferred Date</label>
+                                <input type="date" id="date" name="date" placeholder="DD/MM/YY">
+                            </div>
+
+                            <div>
+                                <label for="time">preferred Time</label>
+                                <input type="number" id="time" name="time" placeholder="e.g 7.00 PM">
+                            </div>
+                        </div>
+
+                        <div class="request">
+                            <label for="request">Special Request</label>
+                            <textarea id="request" name="request" rows="5" cols="35">Allergies, Occassions, Dietary needs...</textarea>
+                        </div>
+
+                        <button>
+                            SUBMIT RESERVATION
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.5465334958594!2d7.533365873482285!3d6.45221082399081!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1044a411e17506f9%3A0xf243116ceeab7af6!2s121%20Nza%20St%2C%20Independence%20Layout%2C%20Enugu%20400102%2C%20Enugu!5e0!3m2!1sen!2sng!4v1777062758721!5m2!1sen!2sng" width="100%" height="500/100vh" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+
+<!-- FOOTER SECTION -->
+    <footer>
+    <div class="footer-inner">
+      <p class="footer-logo">Restaurante Peak</p>
+
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <ul class="footer-social">
+        <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="#" target="_blank" rel="noopener noreferrer">TripAdvisor</a></li>
+      </ul>
+
+      <p class="footer-copy">&copy; 2026 Restaurante Peak. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
